@@ -95,12 +95,6 @@ function Home() {
               supervised by Ruiming Wang. I also work with Charles Kemp on computational models of
               Chinese language processing.
             </p>
-            <p>
-              My research focuses on Chinese language processing across listening, speaking, reading,
-              and writing. I am particularly interested in how learning and experience shape the
-              representations and processes that support language use. My approach combines
-              computational modeling, especially neural networks, with behavioral experiments and EEG.
-            </p>
           </div>
         </section>
 
