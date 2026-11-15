@@ -6,6 +6,8 @@ export const profile = {
   location: "Guangzhou, China",
   email: "yoka241678@gmail.com",
   scholar: "https://scholar.google.com/citations?user=6OQ85PgAAAAJ&hl=en",
+  wang: "https://psy.scnu.edu.cn/a/20210522/19.html",
+  kemp: "https://charleskemp.com/",
 };
 
 export const nav = [

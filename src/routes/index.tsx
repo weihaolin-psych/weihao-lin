@@ -18,6 +18,18 @@ const filters: { id: Filter; label: string }[] = [
   { id: "preprint", label: "Preprints" },
 ];
 
+function linkPeople(text: string) {
+  return text.split(/(Ruiming Wang|Charles Kemp)/g).map((part, index) => {
+    const href = part === "Ruiming Wang" ? profile.wang : part === "Charles Kemp" ? profile.kemp : null;
+    if (!href) return part;
+    return (
+      <a key={index} href={href} className="underline underline-offset-4 hover:text-fg">
+        {part}
+      </a>
+    );
+  });
+}
+
 function Portrait() {
   return (
     <div
@@ -92,8 +104,15 @@ function Home() {
           <div className="mt-6 max-w-2xl space-y-4 text-lg leading-relaxed text-muted">
             <p>
               I am a PhD candidate in the School of Psychology at South China Normal University,
-              supervised by Ruiming Wang. I also work with Charles Kemp on computational models of
-              Chinese language processing.
+              supervised by{" "}
+              <a href={profile.wang} className="underline underline-offset-4 hover:text-fg">
+                Ruiming Wang
+              </a>
+              . I also work with{" "}
+              <a href={profile.kemp} className="underline underline-offset-4 hover:text-fg">
+                Charles Kemp
+              </a>{" "}
+              on computational models of Chinese language processing.
             </p>
             <p>
               My research focuses on Chinese language processing across listening, speaking, reading,
@@ -112,7 +131,7 @@ function Home() {
                 <p className="w-36 shrink-0 text-muted">{item.years}</p>
                 <div>
                   <h3 className="text-lg font-semibold">{item.degree}</h3>
-                  <p className="mt-2 max-w-xl leading-relaxed text-muted">{item.detail}</p>
+                  <p className="mt-2 max-w-xl leading-relaxed text-muted">{linkPeople(item.detail)}</p>
                 </div>
               </li>
             ))}
