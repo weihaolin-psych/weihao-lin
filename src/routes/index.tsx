@@ -91,16 +91,15 @@ function Home() {
           <h2 className="text-3xl font-bold tracking-tight">About</h2>
           <div className="mt-6 max-w-2xl space-y-4 text-lg leading-relaxed text-muted">
             <p>
-              I am a fourth-year PhD candidate in the School of Psychology at South China Normal
-              University, supervised by Professor Ruiming Wang. My research sits in Chinese psycholinguistics:
-              how orthographic information is retrieved for handwriting, how a second language can
-              disturb that retrieval, and how computational models can be held to the same behavioral
-              patterns people show.
+              I am a PhD candidate in the School of Psychology at South China Normal University,
+              supervised by Ruiming Wang. I also work with Charles Kemp on computational models of
+              Chinese language processing.
             </p>
             <p>
-              The work uses behavioral experiments, EEG, and statistical modeling. I am currently
-              extending it with neural-network models of retrieval difficulty, in collaboration with
-              Professor Charles Kemp.
+              My research focuses on Chinese language processing across listening, speaking, reading,
+              and writing. I am particularly interested in how learning and experience shape the
+              representations and processes that support language use. My approach combines
+              computational modeling, especially neural networks, with behavioral experiments and EEG.
             </p>
           </div>
         </section>
