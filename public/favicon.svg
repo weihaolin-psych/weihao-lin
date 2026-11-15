@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Weihao Lin">
+  <rect width="32" height="32" rx="6" fill="#141311"/>
+  <path fill="#ece6da" d="M6.2 9.2h2.15l2.05 6.55 2.05-6.55h2.15L10.15 20.1H8.35L6.2 9.2zm6.55 0h2.05v8.75h4.15v2.15h-6.2V9.2z"/>
+  <rect x="8.2" y="23.15" width="15.6" height="1.35" fill="#d4b483"/>
+</svg>
