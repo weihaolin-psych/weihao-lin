@@ -100,16 +100,36 @@
   padding-bottom: 120px;
 }
 .hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 196px;
+  grid-template-areas:
+    "name photo"
+    "copy photo";
+  column-gap: 48px;
+  row-gap: 28px;
+  align-items: start;
   padding-block: 96px 48px;
 }
 .hero-name {
+  grid-area: name;
   font-size: clamp(48px, 7vw, 76px);
   font-weight: 500;
   line-height: 0.96;
   letter-spacing: -0.055em;
 }
+.hero-copy {
+  grid-area: copy;
+  min-width: 0;
+}
+.portrait {
+  grid-area: photo;
+  justify-self: start;
+  width: 168px;
+  height: 216px;
+  object-fit: cover;
+}
 .hero-role {
-  margin-top: 28px;
+  margin-top: 0;
   font-size: 17px;
   font-weight: 400;
   line-height: 1.5;
@@ -124,35 +144,17 @@
 .hero-affiliation a:hover {
   color: var(--color-fg);
 }
-.availability {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin-top: 32px;
-  color: #d6d6d6;
-  font-size: 13px;
-  line-height: 1.5;
-  letter-spacing: 0.01em;
-}
-.status-dot {
-  width: 5px;
-  height: 5px;
-  border-radius: 50%;
-  background: #ffffff;
-  flex-shrink: 0;
-}
 .contact-links {
   display: flex;
   flex-wrap: wrap;
   column-gap: 28px;
-  margin-top: 6px;
+  margin-top: 20px;
   font-size: 14px;
 }
 .contact-links a {
   display: inline-flex;
-  align-items: flex-end;
-  min-height: 36px;
-  padding-bottom: 2px;
+  align-items: center;
+  min-height: 32px;
   color: var(--color-muted);
   text-underline-offset: 4px;
 }
@@ -337,22 +339,29 @@
     white-space: nowrap;
   }
   .hero {
-    padding-block: 56px 48px;
+    grid-template-columns: minmax(0, 1fr) 96px;
+    grid-template-areas:
+      "name photo"
+      "copy copy";
+    column-gap: 16px;
+    row-gap: 20px;
+    padding-block: 48px 40px;
+  }
+  .portrait {
+    width: 84px;
+    height: 108px;
+    justify-self: start;
   }
   .hero-name {
-    font-size: 44px;
+    align-self: center;
+    font-size: 40px;
     letter-spacing: -0.05em;
   }
   .hero-role {
-    margin-top: 22px;
     font-size: 16px;
   }
   .hero-affiliation {
     font-size: 14px;
-  }
-  .availability {
-    margin-top: 24px;
-    font-size: 13px;
   }
   .contact-links {
     column-gap: 20px;

@@ -60,18 +60,17 @@ function Home() {
       <main id="top" className="page-width main-content">
         <section className="hero">
           <h1 className="hero-name">{profile.name}</h1>
-          <p className="hero-role">{profile.role}</p>
-          <p className="hero-affiliation">
-            <a href={profile.affiliationUrl}>{profile.affiliation}</a>
-            <span> · {profile.location}</span>
-          </p>
-          <p className="availability">
-            <span className="status-dot" aria-hidden="true" />
-            Open to postdoctoral positions
-          </p>
-          <div className="contact-links">
-            <a href={`mailto:${profile.email}`}>{profile.email}</a>
-            <a href={profile.scholar}>Google Scholar</a>
+          <img className="portrait" src="/portrait.jpg" alt="Weihao Lin" width={168} height={216} />
+          <div className="hero-copy">
+            <p className="hero-role">{profile.role}</p>
+            <p className="hero-affiliation">
+              <a href={profile.affiliationUrl}>{profile.affiliation}</a>
+              <span> · {profile.location}</span>
+            </p>
+            <div className="contact-links">
+              <a href={`mailto:${profile.email}`}>{profile.email}</a>
+              <a href={profile.scholar}>Google Scholar</a>
+            </div>
           </div>
         </section>
 
