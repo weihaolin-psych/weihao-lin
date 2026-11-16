@@ -6,6 +6,7 @@ export const profile = {
   location: "Guangzhou, China",
   email: "yoka241678@gmail.com",
   scholar: "https://scholar.google.com/citations?user=6OQ85PgAAAAJ&hl=en",
+  github: "https://github.com/weihaolin-psych",
   wang: "https://psy.scnu.edu.cn/a/20210522/19.html",
   kemp: "https://charleskemp.com/",
 };
@@ -53,6 +54,7 @@ export type Paper = {
   citation: string;
   href?: string;
   hrefLabel?: string;
+  materials?: readonly { label: string; href: string }[];
   kind: PaperKind;
   note?: string;
   firstAuthor: boolean;
@@ -66,8 +68,12 @@ export const papers: Paper[] = [
     authors: ["Weihao Lin", "Yongqi Su", "Yueran Yang", "Ruiming Wang", "Charles Kemp"],
     venue: "OSF preprint",
     citation: "Under review.",
-    href: "https://scholar.google.com/citations?user=6OQ85PgAAAAJ&hl=en",
-    hrefLabel: "Scholar",
+    href: "https://osf.io/z6m2k_v1",
+    hrefLabel: "Preprint",
+    materials: [
+      { label: "Code", href: "https://github.com/weihaolin-psych/OrthoNet" },
+      { label: "Data", href: "https://doi.org/10.5281/zenodo.23524011" },
+    ],
     kind: "preprint",
     firstAuthor: true,
   },
@@ -101,6 +107,7 @@ export const papers: Paper[] = [
     citation: "53(6), 1803–1819.",
     href: "https://doi.org/10.3758/s13421-025-01684-2",
     hrefLabel: "DOI",
+    materials: [{ label: "Data", href: "https://osf.io/4jhq8" }],
     kind: "journal",
     firstAuthor: true,
   },
@@ -120,6 +127,7 @@ export const papers: Paper[] = [
     citation: "78(7), 1321–1334.",
     href: "https://doi.org/10.1177/17470218241279047",
     hrefLabel: "DOI",
+    materials: [{ label: "OSF", href: "https://osf.io/wghkr" }],
     kind: "journal",
     firstAuthor: false,
   },
@@ -133,6 +141,7 @@ export const papers: Paper[] = [
     citation: "27(5), 862–873.",
     href: "https://doi.org/10.1017/S1366728924000166",
     hrefLabel: "DOI",
+    materials: [{ label: "OSF", href: "https://osf.io/yhs4m" }],
     kind: "journal",
     firstAuthor: false,
   },
@@ -166,6 +175,7 @@ export const papers: Paper[] = [
     citation: "74(9), 1497–1511.",
     href: "https://doi.org/10.1177/17470218211004385",
     hrefLabel: "DOI",
+    materials: [{ label: "Data", href: "https://osf.io/zfg5v" }],
     kind: "journal",
     firstAuthor: false,
   },

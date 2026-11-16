@@ -70,6 +70,7 @@ function Home() {
             <div className="contact-links">
               <a href={`mailto:${profile.email}`}>{profile.email}</a>
               <a href={profile.scholar}>Google Scholar</a>
+              <a href={profile.github}>GitHub</a>
             </div>
           </div>
         </section>
@@ -162,6 +163,11 @@ function Home() {
                           {paper.hrefLabel}
                         </a>
                       ) : null}
+                      {paper.materials?.map((item) => (
+                        <a key={item.label} href={item.href} className="paper-link">
+                          {item.label}
+                        </a>
+                      ))}
                     </p>
                   </div>
                 </div>

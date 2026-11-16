@@ -161,8 +161,16 @@
 .contact-links a:first-child {
   color: #f2f2f2;
 }
-.contact-links a:hover {
+.contact-links a:not(:first-child) {
+  color: #f2f2f2;
   text-decoration: underline;
+  text-decoration-color: #6e6e6e;
+  text-decoration-thickness: 1px;
+}
+.contact-links a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+  text-decoration-color: #ffffff;
 }
 .content-section {
   border-top: 1px solid var(--color-line);
