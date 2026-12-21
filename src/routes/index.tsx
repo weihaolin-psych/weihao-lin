@@ -81,16 +81,16 @@ function Home() {
             <p>
               I am a PhD candidate in the School of Psychology at South China Normal University,
               supervised by <a href={profile.wang}>Ruiming Wang</a>. I also work with{" "}
-              <a href={profile.kemp}>Charles Kemp</a> on computational models of Chinese language
-              processing.{" "}
+              <a href={profile.kemp}>Charles Kemp</a> (University of Melbourne) on modeling
+              orthographic retrieval and lexical processing in Chinese.{" "}
               <strong>
-                My research focuses on Chinese language processing across listening, speaking,
-                reading, and writing.
+                My research examines language processing by building simple, principled
+                computational models that explain large-scale patterns in behavioral and corpus
+                data.
               </strong>{" "}
-              I am particularly interested in how learning and experience shape the
-              representations and processes that support language use. My approach combines
-              computational modeling, especially neural networks, with behavioral experiments and
-              EEG.
+              Starting from minimal components, I aim to identify the simplest computational
+              mechanisms needed to account for a cognitive phenomenon. My work combines neural
+              networks and pretrained language models with behavioral experiments and EEG.
             </p>
           </div>
         </section>
