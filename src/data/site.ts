@@ -68,7 +68,7 @@ export const papers: Paper[] = [
     authors: ["Weihao Lin", "Yongqi Su", "Yueran Yang", "Ruiming Wang", "Charles Kemp"],
     venue: "Journal of Memory and Language",
     citation: "Accepted.",
-    href: "https://osf.io/z6m2k_v1",
+    href: "https://www.psyarxiv.org/preprint/z6m2k/v1",
     hrefLabel: "Preprint",
     materials: [
       { label: "Code", href: "https://github.com/weihaolin-psych/OrthoNet" },
