@@ -66,15 +66,15 @@ export const papers: Paper[] = [
     year: 2026,
     title: "A neural network model of retrieval difficulty in Chinese handwriting",
     authors: ["Weihao Lin", "Yongqi Su", "Yueran Yang", "Ruiming Wang", "Charles Kemp"],
-    venue: "OSF preprint",
-    citation: "Under review.",
+    venue: "Journal of Memory and Language",
+    citation: "Accepted.",
     href: "https://osf.io/z6m2k_v1",
     hrefLabel: "Preprint",
     materials: [
       { label: "Code", href: "https://github.com/weihaolin-psych/OrthoNet" },
       { label: "Data", href: "https://doi.org/10.5281/zenodo.23524011" },
     ],
-    kind: "preprint",
+    kind: "journal",
     firstAuthor: true,
   },
   {
