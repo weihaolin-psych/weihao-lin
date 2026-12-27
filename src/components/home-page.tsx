@@ -32,13 +32,6 @@ export function HomePage({ assetBase = "/" }: { assetBase?: string }) {
 
   return (
     <div className="site">
-      <a
-        href="#about"
-        className="sr-only focus:not-sr-only focus:absolute focus:top-3 focus:left-3 focus:z-50 focus:bg-bg focus:px-3 focus:py-2"
-      >
-        Skip to content
-      </a>
-
       <header className="site-header">
         <div className="page-width header-inner">
           <a href="#top" className="wordmark">
