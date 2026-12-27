@@ -67,6 +67,7 @@ export function HomePage({ assetBase = "/" }: { assetBase?: string }) {
               <a href={`mailto:${profile.email}`}>{profile.email}</a>
               <a href={profile.scholar}>Google Scholar</a>
               <a href={profile.github}>GitHub</a>
+              <a>CV</a>
             </div>
           </div>
         </section>
