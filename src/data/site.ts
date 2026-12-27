@@ -106,7 +106,7 @@ export const papers: Paper[] = [
     venue: "Memory & Cognition",
     citation: "53(6), 1803–1819.",
     href: "https://pubmed.ncbi.nlm.nih.gov/39833462/",
-    hrefLabel: "PubMed",
+    hrefLabel: "Article",
     materials: [{ label: "Data", href: "https://osf.io/4jhq8" }],
     kind: "journal",
     firstAuthor: true,
