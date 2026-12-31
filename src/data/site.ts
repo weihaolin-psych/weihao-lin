@@ -7,6 +7,7 @@ export const profile = {
   email: "yoka241678@gmail.com",
   scholar: "https://scholar.google.com/citations?user=6OQ85PgAAAAJ&hl=en",
   github: "https://github.com/weihaolin-psych",
+  cv: "Weihao_Lin_CV.pdf",
   wang: "https://psy.scnu.edu.cn/a/20210522/19.html",
   kemp: "https://charleskemp.com/",
 };
